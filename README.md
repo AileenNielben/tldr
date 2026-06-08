@@ -1,4 +1,4 @@
-# toilet
+# DRNaming
 
 行きたい・行った店リスト。
 
